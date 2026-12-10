@@ -119,6 +119,67 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &137705093
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 137705095}
+  - component: {fileID: 137705094}
+  m_Layer: 0
+  m_Name: MazeManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &137705094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 137705093}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9e064e1279c04e4ca1b3e257429c628, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BlackLodgeMazeGenerator
+  redCurtainWallPrefab: {fileID: 2810248248303989304, guid: a615967fe4fe5cc479b53723ef0202d3, type: 3}
+  chevronFloorMaterial: {fileID: 2100000, guid: 9e6930b62a5ec1d46b530e8121e1594d, type: 2}
+  gridWidth: 13
+  gridHeight: 13
+  cellSize: 2.38
+  wallWidthOverlap: 1
+  floorElevation: 0.08
+  wallHeight: 9.2
+  straightCorridorBias: 0.78
+  chevronLightColor: {r: 0.92941177, g: 0.9019608, b: 0.8392157, a: 1}
+  chevronDarkColor: {r: 0.07058824, g: 0.0627451, b: 0.078431375, a: 1}
+  chevronStripesPerCell: 5
+  enableShiftingWalls: 1
+  shiftInterval: 9
+  shiftDuration: 2.2
+  wallsToShiftPerCycle: 4
+  playerSafeRadius: 3.2
+--- !u!4 &137705095
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 137705093}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -205,13 +266,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.078459114, y: 0, z: 0, w: 0.99691737}
-  m_LocalPosition: {x: 0, y: 5.5, z: -12}
+  m_LocalRotation: {x: 0.38268343, y: 0, z: 0, w: 0.92387956}
+  m_LocalPosition: {x: 0, y: 18, z: -18}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 9, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 45, y: 0, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -737,3 +798,4 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 1522620824}
   - {fileID: 418075509}
+  - {fileID: 137705095}
