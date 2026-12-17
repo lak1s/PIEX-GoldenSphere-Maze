@@ -17,7 +17,7 @@ RenderSettings:
   m_Fog: 1
   m_FogColor: {r: 0.10286673, g: 0.03938234, b: 0.14150941, a: 1}
   m_FogMode: 3
-  m_FogDensity: 0.016
+  m_FogDensity: 0.008
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
   m_AmbientSkyColor: {r: 0.026341878, g: 0.007008723, b: 0.042452842, a: 1}
@@ -150,21 +150,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BlackLodgeMazeGenerator
   redCurtainWallPrefab: {fileID: 2810248248303989304, guid: a615967fe4fe5cc479b53723ef0202d3, type: 3}
   chevronFloorMaterial: {fileID: 2100000, guid: 9e6930b62a5ec1d46b530e8121e1594d, type: 2}
-  gridWidth: 13
-  gridHeight: 13
+  venusStatuePrefab: {fileID: 0}
+  sycamoreTreePrefab: {fileID: 0}
+  armchairPrefab: {fileID: 1854350733124281581, guid: d1ec997616a0f3a43a379c5ee97e785b, type: 3}
+  floorLampPrefab: {fileID: 8357921748868421822, guid: 11fda8592070e514ca48e1739474bb1a, type: 3}
+  saturnLampPrefab: {fileID: 7169638309589467267, guid: 19a0a7750ffe0084eb020af128e22a68, type: 3}
+  tablePrefab: {fileID: 2034710918171469114, guid: 3e29a7d50d7cf7141885bfe4a2f18453, type: 3}
   cellSize: 2.38
-  wallWidthOverlap: 1
   floorElevation: 0.08
-  wallHeight: 9.2
-  straightCorridorBias: 0.78
+  oneWayPortal: 1
   chevronLightColor: {r: 0.92941177, g: 0.9019608, b: 0.8392157, a: 1}
   chevronDarkColor: {r: 0.07058824, g: 0.0627451, b: 0.078431375, a: 1}
   chevronStripesPerCell: 5
-  enableShiftingWalls: 1
-  shiftInterval: 9
-  shiftDuration: 2.2
-  wallsToShiftPerCycle: 4
-  playerSafeRadius: 3.2
 --- !u!4 &137705095
 Transform:
   m_ObjectHideFlags: 0
@@ -474,7 +471,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HorizonMistGenerator
   mistMaterialAsset: {fileID: 2100000, guid: 048dc093f91ed054398f0a17d0586589, type: 2}
-  horizonDistance: 85
+  horizonDistance: 70
   minHeight: -5
   maxHeight: 58
   mistCloudCount: 200
